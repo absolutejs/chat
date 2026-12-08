@@ -1,0 +1,22 @@
+{
+  "name": "@absolutejs/chat",
+  "version": "0.1.0",
+  "description": "Provider-neutral external conversation history and incremental chat sync.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "bun check",
+    "build": "bun build src/index.ts --outdir dist --target=node",
+    "test": "bun test"
+  }
+}

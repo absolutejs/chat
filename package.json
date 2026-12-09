@@ -1,6 +1,7 @@
 {
   "name": "@absolutejs/chat",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "license": "BUSL-1.1",
   "description": "Provider-neutral external conversation history and incremental chat sync.",
   "type": "module",
   "exports": {

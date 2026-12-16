@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/chat",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "license": "BUSL-1.1",
   "description": "Provider-neutral external conversation history and incremental chat sync.",
   "type": "module",
@@ -8,16 +8,28 @@
     ".": {
       "types": "./src/index.ts",
       "import": "./dist/index.js"
-    }
+    },
+    "./manifest": {
+      "types": "./manifest.d.mts",
+      "import": "./manifest.mjs",
+      "default": "./manifest.mjs"
+    },
+    "./manifest.json": "./manifest.json"
   },
   "files": [
     "dist",
     "README.md",
-    "src"
+    "src",
+    "manifest.json",
+    "manifest.mjs",
+    "manifest.d.mts"
   ],
   "scripts": {
     "typecheck": "bun check",
     "build": "bun build src/index.ts --outdir dist --target=node",
     "test": "bun test"
+  },
+  "absolutejs": {
+    "manifestContract": 2
   }
 }

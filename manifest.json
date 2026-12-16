@@ -1,0 +1,23 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/chat",
+    "category": "messaging",
+    "tagline": "Synchronize external conversation history incrementally",
+    "description": "Provider-neutral external conversation history and incremental chat sync.",
+    "docsUrl": "https://github.com/absolutejs/chat"
+  },
+  "discovery": {
+    "intents": ["synchronize external conversation history incrementally"],
+    "keywords": ["messaging", "chat"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Import @absolutejs/chat in application code."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": []
+}

@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/chat",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "license": "BUSL-1.1",
   "description": "Provider-neutral external conversation history and incremental chat sync.",
   "type": "module",
@@ -14,7 +14,8 @@
       "import": "./manifest.mjs",
       "default": "./manifest.mjs"
     },
-    "./manifest.json": "./manifest.json"
+    "./manifest.json": "./manifest.json",
+    "./diagnostics": "./diagnostics.mjs"
   },
   "files": [
     "dist",
@@ -22,7 +23,8 @@
     "src",
     "manifest.json",
     "manifest.mjs",
-    "manifest.d.mts"
+    "manifest.d.mts",
+    "diagnostics.mjs"
   ],
   "scripts": {
     "typecheck": "bun check",
@@ -30,6 +32,8 @@
     "test": "bun test"
   },
   "absolutejs": {
-    "manifestContract": 2
+    "manifestContract": 2,
+    "doctorContract": 1,
+    "doctorHostChecks": true
   }
 }

@@ -35,5 +35,9 @@
     "manifestContract": 2,
     "doctorContract": 1,
     "doctorHostChecks": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/absolutejs/chat.git"
   }
 }
